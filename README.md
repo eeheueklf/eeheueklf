@@ -15,7 +15,7 @@
 
 | period | project | description | skill | Link |
 | :--- | :--- | :--- | :--- | :--- |
-| 2026.04 - Pres. | **Ddingtown** 🎮 | 마크 서버 커뮤니티 | `Next.js`, `Supabase` | [띵타운](https://ddingtown.vercel.app/) |
+| 2026.05 - Pres. | **띵타운** 🎮 | 마크 서버 커뮤니티 | `Next.js`, `Supabase` | [띵타운](https://ddingtown.vercel.app/) |
 | 2026.01 - 2026.03 | **Noiton** 📂 | 노션 템플릿 공유 사이트 | `Next.js`, `Supabase` | [Noiton](https://github.com/eeheueklf/noiton/) |
 | 2025.08 - 2025.10 | **TYLE** ▣ | 타자 연습 및 게임 서비스 | `Next.js`, `FastAPI` | [TYLE](https://github.com/eeheueklf/typinggame/) |
 | 2025.07 - **Pres.** | **히리로그** ✍️ | 기술적 고민, 경험 기록 | `Next.js`, `Docusaurus` | [히리로그](https://github.com/eeheueklf/eeheueklf.github.io/) |
